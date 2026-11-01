@@ -9,7 +9,6 @@
 
 ![](https://komarev.com/ghpvc/?username=Samarth7272&color=blue)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Samarth7272&theme=tokyonight)
 
 ## 📊 GitHub Stats
 
