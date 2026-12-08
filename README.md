@@ -21,10 +21,7 @@
 
 ## 📊 GitHub Activity
 
-<p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
-  <img height="165" src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
-</p>
+<
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
