@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130">
+<style>text{font-family:'Segoe UI',Roboto,Arial,sans-serif;text-anchor:middle}.c{animation:u .9s ease-out both}.b{animation-delay:.15s}.e{animation-delay:.3s}.f{animation-delay:.45s}
+@keyframes u{from{opacity:0;transform:translateY(16px)}}</style>
+<defs><linearGradient id="a"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<g class="c"><rect x="1" y="1" width="205" height="128" rx="18" fill="#0b1224" stroke="#22d3ee" stroke-opacity=".35"/><text x="103" y="68" font-size="46" font-weight="800" fill="url(#a)">3</text><text x="103" y="100" font-size="13" fill="#94a3b8" letter-spacing="1">SOFTWARE INTERNSHIPS</text></g>
+<g class="c b"><rect x="232" y="1" width="205" height="128" rx="18" fill="#0b1224" stroke="#818cf8" stroke-opacity=".35"/><text x="334" y="68" font-size="46" font-weight="800" fill="url(#a)">6</text><text x="334" y="100" font-size="13" fill="#94a3b8" letter-spacing="1">PRODUCTS SHIPPED</text></g>
+<g class="c e"><rect x="463" y="1" width="205" height="128" rx="18" fill="#0b1224" stroke="#a78bfa" stroke-opacity=".35"/><text x="565" y="68" font-size="46" font-weight="800" fill="url(#a)">100+</text><text x="565" y="100" font-size="13" fill="#94a3b8" letter-spacing="1">CHATBOT TESTS RUN</text></g>
+<g class="c f"><rect x="694" y="1" width="205" height="128" rx="18" fill="#0b1224" stroke="#f472b6" stroke-opacity=".35"/><text x="796" y="68" font-size="46" font-weight="800" fill="url(#a)">3</text><text x="796" y="100" font-size="13" fill="#94a3b8" letter-spacing="1">CERTIFICATIONS</text></g>
+</svg>
