@@ -1,3 +1,4 @@
+<p align="center">जय श्री राम 🚩</p>
 <a href="https://www.samarthshukla.cv/">
   <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/hero.svg" alt="Samarth Shukla, Backend and Full-Stack Developer. Visit samarthshukla.cv" width="100%"/>
 </a>
@@ -153,8 +154,6 @@ Dr. K. N. Modi Institute of Engineering and Technology, Ghaziabad
   <a href="https://www.udemy.com/certificate/UC-09063c47-45ff-40f3-a2d1-dc1b06babcaa/"><img src="https://img.shields.io/badge/Udemy-AI_Engineer_Professional-A435F0?style=flat-square&logo=udemy&logoColor=white"/></a>
   <a href="https://www.udemy.com/certificate/UC-bf2034fb-32c0-4b26-b4c1-e374a7775833/"><img src="https://img.shields.io/badge/Udemy-Docker_Kubernetes_MasterClass-A435F0?style=flat-square&logo=udemy&logoColor=white"/></a>
 </p>
-
-<p align="center">जय श्री राम 🚩</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=80&section=footer" width="100%"/>
