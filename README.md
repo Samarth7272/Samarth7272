@@ -6,7 +6,9 @@
 <a href="https://www.samarthshukla.cv/">
   <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/hero.svg" alt="Samarth Shukla, Backend and Full-Stack Developer. Visit samarthshukla.cv" width="100%"/>
 </a>
-  
+
+<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/divider.svg" width="100%"/>
+
 <p align="center">
   <a href="https://www.samarthshukla.cv/"><img src="https://img.shields.io/badge/Portfolio-samarthshukla.cv-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b1020"/></a>
   <a href="https://github.com/Samarth7272/Samarth7272/blob/main/resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-818cf8?style=for-the-badge&labelColor=0b1020"/></a>
