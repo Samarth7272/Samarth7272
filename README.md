@@ -7,55 +7,30 @@
   <a href="https://github.com/Samarth7272/Samarth7272/blob/main/resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-818cf8?style=for-the-badge&labelColor=0b1020"/></a>
   <a href="https://www.linkedin.com/in/samarth-shukla-b72003293"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=0b1020"/></a>
   <a href="mailto:samarthworldwide@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Samarth7272&label=Profile+views&color=818cf8&style=for-the-badge&labelColor=0b1020"/>
+</p>
+
+<h3 align="center">Looking for a backend-minded engineer who ships? Let's talk.</h3>
+
+<p align="center">
+  <a href="https://www.samarthshukla.cv/"><img src="https://img.shields.io/badge/Explore_My_Full_Portfolio-22d3ee?style=for-the-badge"/></a>
 </p>
 
 > [!IMPORTANT]
 > **Open to Software Engineer, Backend and Full-Stack roles.** Final-year B.Tech CSE (2027) · Now: Software Developer Intern at Ricoz Innovation · Available for full-time roles.
 
-<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/whoami.svg" width="100%" alt="Samarth Shukla whoami card"/>
+## 📊 GitHub Activity
+
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+  <img height="165" src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
+</p>
 
 <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/impact.svg" width="100%" alt="3 internships, 6 products shipped, 100+ chatbot tests, 3 certifications"/>
-
-<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/divider.svg" width="100%"/>
-
-## 🎯 Why Hire Me
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-#### ⚙️ Backend Focused
-REST APIs, JWT, OAuth 2.0 and role-based access.
-
-See [CultureBridge](https://github.com/Samarth7272/culturebridge)
-
-</td>
-<td width="33%" valign="top">
-
-#### 🤝 Team Ready
-3 software internships, with code reviews, API docs and integration testing.
-
-</td>
-<td width="33%" valign="top">
-
-#### 🧠 Applied AI
-Explainable vision models and voice-driven AI features.
-
-See [DermaScans](https://github.com/Samarth7272/derma_scans)
-
-</td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/divider.svg" width="100%"/>
-
-## 💼 Experience
-
-| When | Role | Impact |
-|---|---|---|
-| **Nov 2026 – Now** | Software Developer Intern<br/>**Ricoz Innovation** | Backend features from planning to deployment in a remote sprint team: code reviews, debugging, API docs, integration testing |
-| **Aug – Nov 2026** | Software Engineer Intern<br/>**LV8 Tech** | Analyzed REST + OAuth 2.0 integrations (NxtWash, QuickBooks Online): token lifecycle and gaps. Designed a multi-tenant mock API on Next.js, TypeScript, PostgreSQL |
-| **Jun – Jul 2026** | Python Developer Intern<br/>**Codec Technologies** | Flask/FastAPI chatbot tested on 100+ interactions; sentiment analyzer with Hugging Face and visual reports |
 
 <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/divider.svg" width="100%"/>
 
@@ -142,40 +117,22 @@ Sentiment analysis with Hugging Face models.
 
 <details open>
 <summary><b>CultureBridge architecture</b></summary>
-
-```mermaid
-flowchart LR
-    W[Next.js Web] --> API[Express REST API]
-    M[React Native App] --> API
-    API --> AUTH[JWT and Google Sign-In]
-    API --> DB[(MongoDB)]
-```
+<br/>
+<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/arch-culturebridge.svg" width="100%" alt="CultureBridge architecture: Next.js web and React Native app call one Express REST API, backed by JWT and Google Sign-In and MongoDB"/>
 
 </details>
 
-<details>
+<details open>
 <summary><b>DermaScans inference pipeline</b></summary>
-
-```mermaid
-flowchart LR
-    I[Image] --> F[FastAPI] --> P[Preprocess] --> M[PyTorch Model] --> C{Confident?}
-    C -- No --> R[Reject]
-    C -- Yes --> G[Result and Grad-CAM]
-    G --> L[(JSONL Log)]
-```
+<br/>
+<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/arch-dermascans.svg" width="100%" alt="DermaScans inference pipeline: image, FastAPI, preprocess, PyTorch model, confidence check, result with Grad-CAM or rejection"/>
 
 </details>
 
-<details>
+<details open>
 <summary><b>LV8 Tech multi-tenant mock API</b></summary>
-
-```mermaid
-flowchart LR
-    T1[Tenant A] --> API[Next.js + TypeScript REST API]
-    T2[Tenant B] --> API
-    API --> OA[OAuth 2.0 token lifecycle]
-    API --> PG[(PostgreSQL)]
-```
+<br/>
+<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/arch-lv8-multitenant.svg" width="100%" alt="LV8 Tech multi-tenant mock API: tenants call a Next.js and TypeScript REST API with OAuth 2.0 token lifecycle and PostgreSQL"/>
 
 </details>
 
@@ -184,7 +141,9 @@ flowchart LR
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://www.samarthshukla.cv/"><img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/stack.svg" width="100%" alt="Skills: languages, frontend, backend, databases, AI/ML, tools"/></a>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,vite,tailwind"/><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,mongodb,postgres,mysql,sqlite"/><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv,git,github,vercel,docker,postman"/>
 </p>
 
 ## 🎓 Education
@@ -200,29 +159,8 @@ Dr. K. N. Modi Institute of Engineering and Technology, Ghaziabad
   <a href="https://www.udemy.com/certificate/UC-bf2034fb-32c0-4b26-b4c1-e374a7775833/"><img src="https://img.shields.io/badge/Udemy-Docker_Kubernetes_MasterClass-A435F0?style=flat-square&logo=udemy&logoColor=white"/></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/divider.svg" width="100%"/>
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Samarth7272&show_icons=true&theme=tokyonight&include_all_commits=true&hide=stars&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Samarth7272&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
-</p>
-
----
-
-<h3 align="center">Looking for a backend-minded engineer who ships? Let's talk.</h3>
-
-<p align="center">
-  <a href="https://www.samarthshukla.cv/"><img src="https://img.shields.io/badge/Explore_My_Full_Portfolio-22d3ee?style=for-the-badge"/></a>
-</p>
-
 <p align="center">जय श्री राम 🚩</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=110&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=80&section=footer" width="100%"/>
 </p>
