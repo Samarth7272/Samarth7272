@@ -1,9 +1,11 @@
 <p align="center">जय श्री राम 🚩</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=80&section=footer" width="100%"/>
+  
 <a href="https://www.samarthshukla.cv/">
   <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/main/assets/hero.svg" alt="Samarth Shukla, Backend and Full-Stack Developer. Visit samarthshukla.cv" width="100%"/>
 </a>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,100:a78bfa&height=80&section=footer" width="100%"/>
   
 <p align="center">
   <a href="https://www.samarthshukla.cv/"><img src="https://img.shields.io/badge/Portfolio-samarthshukla.cv-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b1020"/></a>
