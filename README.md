@@ -21,8 +21,6 @@
 
 ## 📊 GitHub Activity
 
-<
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Samarth7272/Samarth7272/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
 </p>
